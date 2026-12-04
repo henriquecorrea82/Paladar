@@ -1,0 +1,340 @@
+@charset "utf-8";
+/* CSS Document */
+
+.body
+{
+	background-color:#f0f0f0;
+	text-align:center; 
+	top:0; 
+	vertical-align:top;
+}
+
+BODY
+{
+/* BARRA DE ROLAGEM */	
+	scrollbar-arrow-color:#A1221B;
+	scrollbar-3dlight-color:#FFFFFF;
+	scrollbar-highlight-color:#FFFFFF;
+	scrollbar-face-color:#efa396;
+	scrollbar-shadow-color:#FFFFFF;
+	scrollbar-darkshadow-color:#FFFFFF;
+	scrollbar-track-color:#fffFFf;
+
+}
+
+table
+{
+	text-align:center; 
+	vertical-align:top; 
+	top:0;
+	border:none;
+}
+
+a
+{
+	text-decoration:none;
+	color: #000000;
+}
+
+a:hover
+{
+	color: #000000;	
+}
+
+a:link
+{
+	color: #000000;
+}
+
+a:visited
+{
+	color: #000000;
+}
+
+.corpoTotal
+{
+	background-image:url(images/fundoquadrado.png);
+	background-repeat:no-repeat;
+	background-color:#FFFFFF;
+	vertical-align:top;
+	width: 700px;
+	height: 600px;
+	padding-top: 2px;
+}
+
+.cabecalho
+{
+	background-image:url(images/topo.png);
+	background-repeat:no-repeat;
+	background-position: top;
+	height: 100px;
+	width: 696px;	
+}
+
+
+
+.corpoCentral
+{
+	width:680px;
+	height:336px;
+	text-align: center;
+	vertical-align:top;
+	padding-left: 10px;
+	padding-right:10px;
+}
+
+.menuTotal
+{
+	width: 130px;
+	vertical-align: top;
+	text-align:left;
+	padding: 10px;
+}
+
+.menu
+{
+	elevation:higher;
+	float:left;
+	padding-left: 5px;
+	font-family:Verdana;
+	font-size: 10px;
+	color: #666666;
+	text-decoration:none;
+	height: 18px;
+	text-align: left;
+	border-bottom-color: #999999;
+	border-bottom-style:solid;
+	border-bottom-width: 1px;
+	width: 125px;
+	padding-top:3px;
+	font-weight:bold;
+}
+
+.conteudoTotal
+{
+	vertical-align:top;
+}
+
+.conteudo
+{
+	vertical-align:top; 
+	text-align:center;
+	width:100%;
+	height: 336px;
+}
+
+
+.informacao
+{
+	width:500px;
+	height: 280px;
+	overflow: auto;
+	font-size:10px; 
+	font-family:Verdana; 
+	color:#000000;
+	text-align:justify;
+	vertical-align:top;
+	padding-left: 10px;
+	padding-right: 10px;
+}
+
+.noticia
+{
+	height:250px;
+	width: 250px;
+	overflow:auto;
+	background-image:url(images/fundonoticia.png); 
+	background-position:right; 
+	background-repeat:no-repeat;
+}
+.noticiaTitulo
+{
+	font-size:20px; 
+	font-weight:bold; 
+	font-family:Verdana; 
+	color:#eb3d00;
+}
+
+.noticiaResumo
+{
+	font-size:12px; 
+	font-family:Verdana; 
+	color:#000000; 
+	padding-right:35%;
+}
+
+.rodape
+{
+	background-image:url(images/rodape.png);
+	background-repeat:no-repeat;
+	width:696px; 
+	height:160px; 
+	background-position:bottom center; 
+	vertical-align:middle;
+	elevation:lower;
+}
+
+
+
+
+
+/*		MENU SPRY		*/
+
+/* SpryMenuBarVertical.css - Revision: Spry Preview Release 1.4 */
+
+/* Copyright (c) 2006. Adobe Systems Incorporated. All rights reserved. */
+
+/*******************************************************************************
+
+ LAYOUT INFORMATION: describes box model, positioning, z-order
+
+ *******************************************************************************/
+
+/* O conteudo da barra de menu tem tamanho fixo sem margem e sem padding */
+
+ul
+{
+	padding: 0px;
+	text-align: left;
+	left: 0;
+}
+
+li
+{
+	padding: 0px;
+	text-align: left;
+	left: 0;
+}
+
+ul.MenuBarVertical
+{
+	font-family:Verdana;
+	font-size: 10px;
+	color: #666666;
+	text-decoration:none;
+	text-align: left;
+	border-bottom-color: #999999;
+	border-bottom-style:solid;
+	border-bottom-width: 1px;
+	width: 125px;
+	padding-top:3px;
+	font-weight:bold;
+	margin:0px;
+}
+/* Set the active Menu Bar with this class, currently setting z-index to accomodate IE rendering bug: http://therealcrisp.xs4all.nl/meuk/IE-zindexbug.html */
+ul.MenuBarActive
+{
+
+}
+/* Menu item containers, position children relative to this container and are same fixed width as parent */
+ul.MenuBarVertical li
+{
+	text-align: left;
+	cursor: pointer;
+	width: 120px;
+}
+
+/* SubMenu */
+ul.MenuBarVertical ul
+{
+	margin: -5% 0 0 95%;
+	list-style-type: none;
+	position: absolute;
+	z-index: 1020;
+	cursor: default;
+	width: 120px;
+	left: -1000em;
+	top: 0;
+}
+/* Submenu that is showing with class designation MenuBarSubmenuVisible, we set left to 0 so it comes onto the screen */
+ul.MenuBarVertical ul.MenuBarSubmenuVisible
+{
+	left: 0;
+}
+/* Seta do SubMenu*/
+ul.MenuBarVertical ul li
+{
+	width: 120px;
+}
+
+/*******************************************************************************
+
+ DESIGN INFORMATION: describes color scheme, borders, fonts
+
+ *******************************************************************************/
+
+/* Outermost menu container has borders on all sides */
+ul.MenuBarVertical
+{
+	border: 1px solid #CCC; 
+}
+/* Submenu containers have borders on all sides */
+ul.MenuBarVertical ul
+{
+	border: 1px solid #CCC;
+}
+/* Menu items are a light gray block with padding and no text decoration */
+ul.MenuBarVertical a
+{
+	display: block;
+	cursor: pointer;
+	padding: 0.5em 0.75em;
+	color: #333;
+	text-decoration: none;
+}
+/* Menu items that have mouse over or focus have a blue background and white text */
+ul.MenuBarVertical a:hover, ul.MenuBarVertical a:focus
+{
+	color: #FFF;
+}
+/* Menu items that are open with submenus are set to MenuBarItemHover with a blue background and white text */
+ul.MenuBarVertical a.MenuBarItemHover, ul.MenuBarVertical a.MenuBarItemSubmenuHover, ul.MenuBarVertical a.MenuBarSubmenuVisible
+{
+	color: #CCC;
+}
+
+/*******************************************************************************
+
+ SUBMENU INDICATION: styles if there is a submenu under a given menu item
+
+ *******************************************************************************/
+
+/* Menu items that have a submenu have the class designation MenuBarItemSubmenu and are set to use a background image positioned on the far left (95%) and centered vertically (50%) */
+ul.MenuBarVertical a.MenuBarItemSubmenu
+{
+	background-image: url(SpryAssets/SpryMenuBarRight.gif);
+	background-repeat: no-repeat;
+	background-position: 95% 50%;
+}
+
+/* Menu items that are open with submenus have the class designation MenuBarItemSubmenuHover and are set to use a "hover" background image positioned on the far left (95%) and centered vertically (50%) */
+ul.MenuBarVertical a.MenuBarItemSubmenuHover
+{
+	background-image: url(SpryAssets/SpryMenuBarRightHover.gif);
+	background-repeat: no-repeat;
+	background-position: 95% 50%;
+}
+
+/*******************************************************************************
+
+ BROWSER HACKS: the hacks below should not be changed unless you are an expert
+
+ *******************************************************************************/
+
+/* HACK FOR IE: to make sure the sub menus show above form controls, we underlay each submenu with an iframe */
+ul.MenuBarVertical iframe
+{
+	position: absolute;
+	/*z-index: 1010;*/
+}
+/* HACK FOR IE: to stabilize appearance of menu items; the slash in float is to keep IE 5.0 from parsing */
+@media screen, projection
+{
+	ul.MenuBarVertical li.MenuBarItemIE
+	{
+		display: inline;
+		f\loat: left;
+		background: #FFF;
+	}
+}
+

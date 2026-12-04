@@ -1,0 +1,34 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+</head>
+
+<link href="styles.css" rel="stylesheet" type="text/css" />
+<body  bgcolor="#FFFFFF">
+	<div class="informacao">
+     <center><img src="images/banner.gif" align="center" /></center><br />
+     <table><tr><td class="informacao">A solução baseia-se em uma técnica CSS que foi denominada por Dan Cederholm de "Faux Columns" que podemos traduzir para "Falsas Colunas". Trata-se na verdade de simular a cor das colunas com uso de uma imagem de fundo. 
+Notar contudo, de que nada adiantará colocar a imagem como fundo da coluna individualmente.
+Temos que colocar a imagem no elemento que está por trás das duas colunas, para que quando acabe a coluna o fundo apereça por trás, dando a impressão de continuidade até o rodapé.
+
+Vamos em frente.
+O elemento que está por trás das colunas é a div#tudo. É nele que colocaremos uma imagem de fundo para simular a cor das colunas.
+Uma imagem vale mais que mil palavras. Então, para entender o que vai acontecer, veja a seguir a imagem que colocarei como fundo e farei com que ela se repita na vertical, preenchendo todo o elemento.
+</td><td class="informacao">
+Imagem para faux columns:
+
+A regra CSS para colocar a imagem de fundo na div#tudo e o resultado no nosso layout, pode ser visto nesta página exemplo -6.
+
+Hum! agora sim, deu para ver que apesar de a coluna de navegação ter esticado para baixo, a cor da coluna principal estendeu-se até o rodapé.
+Compare com o a mesma página sem faux column.
+
+E se o conteúdo esticar a coluna principal? Sem problemas e você já deve ter concluido o que acontecerá. Veja nesta página exemplo -7. Compare com o a mesma página sem faux column.
+
+Notar por fim que aquele espaço de 2px entre as colunas foi preenchido com a cor preta existente na imagem da faux column, simulando uma borda. É claro que você pode deixar uma espaço maior ali e projetar uma borda decorativa entre as colunas. 
+</td></tr></table>
+
+     </div>
+</body>
+</html>
